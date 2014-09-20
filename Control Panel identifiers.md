@@ -1,6 +1,7 @@
 # Control Panel identifiers
+
 | **GUID** | **Control Panel Item** |
-|--- |--- |
+| --- | --- |
 | 259ef4b1-e6c9-4176-b574-481532c9bce8 | Game Controllers |
 | 74246bfc-4c96-11d0-abef-0020af6b0b7a | Device Manager |
 | 87d66a43-7b11-4a28-9811-c86ee395acf7 | Indexing Options |
@@ -18,8 +19,9 @@
 | 78cb147a-98ea-4aa6-b0df-c8681f69341c | Windows CardSpace |
 
 The following control panel items are specific to Windows Vista.
+
 | **GUID** | **Control Panel Item** |
-|--- |--- |
+| --- | --- |
 | 087da31b-0dd3-4537-8e23-64a18591f88b | Windows Security Center |
 | 37efd44d-ef8d-41b1-940d-96973a50e9e0 | Windows Sidebar Properties (Desktop Gadgets) |
 | 3e7efb4c-faf1-453d-89eb-56026875ef90 | Windows Marketplace |
@@ -32,8 +34,9 @@ The following control panel items are specific to Windows Vista.
 | fcfeecae-ee1b-4849-ae50-685dcf7717ec | Problem Reports and Solutions |
 
 Windows 7 and later?
+
 | **GUID** | **Control Panel Item** |
-|--- |--- |
+| --- | --- |
 | 36eef7db-88ad-4e81-ad49-0e313f0c35f8 | Windows Update |
 | 7007acc7-3202-11d1-aad2-00805fc1270e | Connections |
 | 8e908fc9-becc-40f6-915b-f4ca0e70d03d | Network and Sharing Center |

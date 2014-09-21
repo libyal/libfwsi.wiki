@@ -1,6 +1,7 @@
 Control Panel identifiers
 -------
 
+.
 [options="header"]
 |====
 |GUID |Control Panel Item
@@ -23,6 +24,7 @@ Control Panel identifiers
 
 The following control panel items are specific to Windows Vista.
 
+.
 [options="header"]
 |====
 |GUID |Control Panel Item
@@ -40,6 +42,7 @@ The following control panel items are specific to Windows Vista.
 
 Windows 7 and later?
 
+.
 [options="header"]
 |====
 |GUID |Control Panel Item

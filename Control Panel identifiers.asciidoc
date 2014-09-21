@@ -1,6 +1,17 @@
 Control Panel identifiers
 -------
 
+[cols="2"]
+|===
+|plain
+|plain
+|RED
+{set:cellbgcolor:red}
+|plain
+{set:cellbgcolor!}
+|===
+
+
 ,===
 GUID,Control Panel Item
 259ef4b1-e6c9-4176-b574-481532c9bce8,Game Controllers

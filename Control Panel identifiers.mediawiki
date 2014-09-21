@@ -1,20 +1,14 @@
-Control Panel identifiers
--------
+= Control Panel identifiers =
 
-[cols="2"]
-|===
-|plain
-|plain
-|RED
-{set:cellbgcolor:red}
-|plain
-{set:cellbgcolor!}
-|===
+{| class="wikitable"
+|-
+! GUID
+! Control Panel Item
+|-
+| 259ef4b1-e6c9-4176-b574-481532c9bce8
+| Game Controllers
+|}
 
-
-,===
-GUID,Control Panel Item
-259ef4b1-e6c9-4176-b574-481532c9bce8,Game Controllers
 74246bfc-4c96-11d0-abef-0020af6b0b7a,Device Manager
 87d66a43-7b11-4a28-9811-c86ee395acf7,Indexing Options
 a304259d-52b8-4526-8b1a-a1d6cecc8243,iSCSI Initiator

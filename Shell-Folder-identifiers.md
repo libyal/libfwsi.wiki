@@ -217,5 +217,6 @@ Values:
 
 **TODO unverified known folder identifiers**
 
+| **GUID** | **Description** |
 | --- | --- |
 | {00028b00-0000-0000-c000-000000000046} | Microsoft Network |

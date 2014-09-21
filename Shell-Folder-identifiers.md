@@ -16,7 +16,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {0142e4d0-fb7a-11dc-ba4a-000ffe7ab428} | 7, 8 | | Biometric Devices (Biometrics) |
 | {025a5937-a6be-4686-a844-36fe4bec8b6d} | Vista, 2008, 7, 8 | | Power Options |
 | {031e4825-7b94-4dc3-b131-e946b44c8dd5} | 2008, 7, 8 | | Users Libraries |
-| {04731b67-d933-450a-90e6-4acd2e9408fe} | Vista, 2008, 7, 8 | ``` CLSID_SearchFolder ``` | Search Folder |
+| {04731b67-d933-450a-90e6-4acd2e9408fe} | Vista, 2008, 7, 8 | CLSID_SearchFolder | Search Folder |
 | {05d7b0f4-2121-4eff-bf6b-ed3f69b894d9} | 2008, 7, 8 | | Taskbar (Notification Area Icons) |
 | {0875dcb6-c686-4243-9432-adccf0b9f2d7} | 7 | | Microsoft !OneNote Namespace Extension for Windows Desktop Search |
 | {0afaced1-e828-11d1-9187-b532f1e9575d} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Folder Shortcut |
@@ -85,7 +85,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {63da6ec0-2e98-11cf-8d82-444553540000} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Microsoft FTP Folder |
 | {640167b4-59b0-47a6-b335-a6b3c0695aea} | XP, 2003 | | Portable Media Devices |
 | {645ff040-5081-101b-9f08-00aa002f954e} | NT4, 2000, XP, 2003, Vista, 2008, 7, 8 | | Recycle Bin |
-| {64693913-1c21-4f30-a98f-4e52906d3b56} | 8 | ``` CLSID_AppInstanceFolder ``` | |
+| {64693913-1c21-4f30-a98f-4e52906d3b56} | 8 | CLSID_AppInstanceFolder | |
 | {67718415-c450-4f3c-bf8a-b487642dc39b} | Vista, 7, 8 | | Windows Features |
 | {6785bfac-9d2d-4be5-b7e2-59937e8fb80a} | 2008, 7, 8 | | Other Users Folder |
 | {67ca7650-96e6-4fdd-bb43-a8e774f73a57} | 7, 8 | | Home Group Control Panel (Home Group) |
@@ -120,7 +120,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {96437431-5a90-4658-a77c-25478734f03e} | 2008 | | Server Manager |
 | {96ae8d84-a250-4520-95a5-a47a7e3c548b} | Vista, 7, 8 | | Parental Controls |
 | {98d99750-0b8a-4c59-9151-589053683d73} | 7, 8 | | Windows Search Service Media Center Namespace Extension Handler |
-| {98f275b4-4fff-11e0-89e2-7b86dfd72085} | 8 | ``` CLSID_StartMenuLauncherProviderFolder ``` | |
+| {98f275b4-4fff-11e0-89e2-7b86dfd72085} | 8 | CLSID_StartMenuLauncherProviderFolder | |
 | {992cffa0-f557-101a-88ec-00dd010ccc48} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Network Connections (Network and Dial-up Connections) |
 | {9a096bb5-9dc3-4d1c-8526-c3cbf991ea4e} | XP, Vista, 2008, 7, 8 | | Internet Explorer RSS Feeds Folder |
 | {9c60de1e-e5fc-40f4-a487-460851a8d915} | Vista, 2008, 7, 8 | | AutoPlay |
@@ -128,7 +128,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {9db7a13c-f208-4981-8353-73cc61ae2783} | XP, 2003, 2008, 7, 8 | | Previous Versions |
 | {9f433b7c-5f96-4ce1-ac28-aeaa1cc04d7c} | Vista | | Security Center |
 | {9fe63afd-59cf-4419-9775-abcc3849f861} | 7, 8 | | System Recovery (Recovery) |
-| {a00ee528-ebd9-48b8-944a-8942113d46ac} | 8 | ``` CLSID_StartMenuCommandingProviderFolder ``` | |
+| {a00ee528-ebd9-48b8-944a-8942113d46ac} | 8 | CLSID_StartMenuCommandingProviderFolder | |
 | {a3c3d402-e56c-4033-95f7-4885e80b0111} | 2008, 7, 8 | | Previous Versions Results Delegate Folder |
 | {a5a3563a-5755-4a6f-854e-afa3230b199f} | 2008, 7, 8 | | Library Folder |
 | {a5e46e3a-8849-11d1-9d8c-00c04fc99d61} | 2000, XP, 2003, Vista | | Microsoft Browser Architecture |
@@ -167,11 +167,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {d6277990-4c6a-11cf-8d87-00aa0060f5bf} | 2000, XP, 2003 | | Scheduled Tasks |
 | {d8559eb9-20c0-410e-beda-7ed416aecc2a} | Vista, 7, 8 | | Windows Defender |
 | {d9ef8727-cac2-4e60-809e-86f80a666c91} | 8 | | Secure Startup (BitLocker Drive Encryption) |
-| {daf95313-e44d-46af-be1b-cbacea2c3065} | 2008, 7, 8 | ``` CLSID_StartMenuProviderFolder ``` | |
+| {daf95313-e44d-46af-be1b-cbacea2c3065} | 2008, 7, 8 | CLSID_StartMenuProviderFolder | |
 | {dffacdc5-679f-4156-8947-c5c76bc0b67f} | Vista, 2008, 7, 8 | | Delegate folder that appears in Users Files Folder |
 | {e17d4fc0-5564-11d1-83f2-00a0c90dc849} | 2000, XP, 2003 | | Search Results Folder |
 | {e211b736-43fd-11d1-9efb-0000f8757fcd} | XP, 2003 | | Scanners and Cameras |
-| {e345f35f-9397-435c-8f95-4e922c26259e} | 2008, 7, 8 | ``` CLSID_StartMenuPathCompleteProviderFolder ``` | |
+| {e345f35f-9397-435c-8f95-4e922c26259e} | 2008, 7, 8 | CLSID_StartMenuPathCompleteProviderFolder | |
 | {e413d040-6788-4c22-957e-175d1c513a34} | Vista, 7, 8 | | Sync Center Conflict Delegate Folder |
 | {e773f1af-3a65-4866-857d-846fc9c4598a} | XP, 2003 | | Shell Storage Folder Viewer |
 | {e7de9b1a-7533-4556-9484-b26fb486475e} | Vista, 2008, 7 | | Network Map |

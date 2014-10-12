@@ -1,6 +1,8 @@
 libfwsi is a library to access the Windows Shell Item format.
 
-**Note this project has an experimental status.**
+Project information:
+* Status: alpha
+* Licence: LGPLv3+
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfwsi/wiki/Building)

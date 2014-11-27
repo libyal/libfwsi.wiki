@@ -6,5 +6,6 @@ Project information:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfwsi/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSajVqblZQT3FYZzg/)
+* [Downloads](https://github.com/libyal/libfwsi/releases)
+* [Documentation](https://googledrive.com/host/0B3fBvzttpiiSajVqblZQT3FYZzg/)
 

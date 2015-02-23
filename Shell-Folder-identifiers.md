@@ -136,7 +136,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {a8a91a66-3a7d-4424-8d24-04e180695c7a} | 2008, 7, 8 | | Device Center (Devices and Printers) |
 | {aee2420f-d50e-405c-8784-363c582bf45a} | 2008, 7, 8 | | Device Pairing Folder |
 | {afdb1f70-2a4c-11d2-9039-00c04f8eeb3e} | 2000, XP, 2003, 8 | | Offline Files Folder |
-| {b155bdf8-02f0-451e-9a26-ae317cfd7779} | Vista, 2008, 7, 8 | | Delegate folder that appears in Computer |
+| {b155bdf8-02f0-451e-9a26-ae317cfd7779} | Vista, 2008, 7, 8 | | Nethood delegate folder (Delegate folder that appears in Computer) |
 | {b2952b16-0e07-4e5a-b993-58c52cb94cae} | Vista, 2008, 7, 8 | | DB Folder |
 | {b4fb3f98-c1ea-428d-a78a-d1f5659cba93} | 2008, 7, 8 | | Other Users Folder |
 | {b98a2bea-7d42-4558-8bd1-832f41bac6fd} | 7, 8 | | Backup And Restore (Backup and Restore Center) |

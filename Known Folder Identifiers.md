@@ -217,9 +217,9 @@ Values obtained from:
 * [ShellFolderIdentifiers Shell Folder identifiers](https://github.com/libyal/libfwsi/wiki/Shell-Folder-Identifiers)
 
 # External Links
-* [http://msdn.microsoft.com/en-us/library/ee330741%28VS.85%29.aspx MSDN: Canonical Names of Control Panel Items]
-* [http://msdn.microsoft.com/en-us/library/bb776911%28v=VS.85%29.aspx MSDN: Known Folders]
-* [http://msdn.microsoft.com/en-us/library/windows/desktop/bb762494(v=vs.85).aspx MSDN: CSIDL]
-* [http://msdn.microsoft.com/en-us/library/dd378457%28v=vs.85%29.aspx MSDN: KNOWNFOLDERID]
-* [http://msdn.microsoft.com/en-us/library/aa453707.aspx MSDN: SHGetSpecialFolderPath (Windows CE 5.0)]
-* [http://msdn.microsoft.com/en-us/library/bb774096(v=vs.85).aspx MSDN: ShellSpecialFolderConstants enumeration]
+* [MSDN: Canonical Names of Control Panel Items](http://msdn.microsoft.com/en-us/library/ee330741%28VS.85%29.aspx]
+* [MSDN: Known Folders](http://msdn.microsoft.com/en-us/library/bb776911%28v=VS.85%29.asp]
+* [MSDN: CSIDL](http://msdn.microsoft.com/en-us/library/windows/desktop/bb762494(v=vs.85).aspx]
+* [MSDN: KNOWNFOLDERID](http://msdn.microsoft.com/en-us/library/dd378457%28v=vs.85%29.aspx]
+* [MSDN: SHGetSpecialFolderPath (Windows CE 5.0)](http://msdn.microsoft.com/en-us/library/aa453707.aspx]
+* [MSDN: ShellSpecialFolderConstants enumeration](http://msdn.microsoft.com/en-us/library/bb774096(v=vs.85).aspx]

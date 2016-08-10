@@ -23,7 +23,7 @@ To retrieve the source distribution package go to the [downloads](https://github
 libfwsi-alpha-<version>.tar.gz
 ```
 
-To extract the source package run:
+To extract the source distribution package run:
 ```
 tar xfv libfwsi-alpha-<version>.tar.gz
 ```
@@ -36,7 +36,7 @@ libfwsi-<version>
 ## Git
 **Note that the git repository holds the development version of the source code.**
 
-**If you are not developing it is recommended that you download a source package instead.**
+**If you are not developing it is recommended that you download a source distribution package instead.**
 
 To retrieve the source from the git repository make sure to install:
 

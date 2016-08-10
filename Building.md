@@ -1,7 +1,7 @@
 # Introduction
 The libfwsi source code can be build with different compilers:
 
-* Using GNU Compiler Collection (GCC)
+* [Using GNU Compiler Collection (GCC)](Building#using-gnu-compiler-collection-gcc)
   * Using Cygwin
 * Using Minimalist GNU for Windows (MinGW)
 * Using Microsoft Visual Studio

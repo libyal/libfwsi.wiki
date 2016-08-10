@@ -1,20 +1,24 @@
+# Read first
+GitHub will offer you the download options "Source code (zip)" and "Source code (tar.gz)". These are copies of the source, as-is, in the git repository and not suited for distribution. Instead it is highly recommend to use the provided source distribution package, created by `make dist`, which contains all the necessary dependencies.
+
 # Introduction
 The libfwsi source code can be build with different compilers:
 
 * [Using GNU Compiler Collection (GCC)](Building#using-gnu-compiler-collection-gcc)
-  * Using Cygwin
-* Using Minimalist GNU for Windows (MinGW)
-* Using Microsoft Visual Studio
+  * [Using Cygwin](Building#cygwin)
+* [Using Minimalist GNU for Windows (MinGW)](Building#using-minimalist-gnu-for-windows-mingw)
+* [Using Microsoft Visual Studio](Building#using-microsoft-visual-studio)
 
 Or directly packaged with different package managers:
 
-* Using Debian package tools (DEB)
-* Using RedHat package tools (RPM)
-* Using Mac OS X pkgbuild
+* [Using Debian package tools (DEB)](Building#using-debian-package-tools-deb)
+* [Using RedHat package tools (RPM)](Building#using-redhat-package-tools-rpm)
+* [Using Mac OS X pkgbuild](Building#using-mac-os-x-pkgbuild)
+* [Using setup.py](Building#using-setup.py)
 
 # Getting the source
-## Source package
-To retrieve the source package go to the [downloads](https://github.com/libyal/libfwsi/releases) page and download the file named:
+## Source distribution package
+To retrieve the source distribution package go to the [downloads](https://github.com/libyal/libfwsi/releases) page and download the file named:
 ```
 libfwsi-alpha-<version>.tar.gz
 ```
@@ -117,6 +121,19 @@ To make a static library add --enable-shared=no to configure, .e.g:
 ./configure --enable-shared=no
 ```
 
+## Python-bindings
+To compile the Python-bindings you'll need the Python development files.
+
+Make sure that on:
+
+* a Linux machine, you have python-dev (Debian-based) or python-devel (RedHat-based) installed.
+* a Mac OS X machine, XCode if you're using a different Python source tree see Mac OS X notes below.
+
+Adding --enable-python when running ./configure will enable the Python-bindings to be build.
+```
+./configure --enable-python
+```
+
 ## Cygwin
 If you want to use Cygwin to build libfwsi make sure to have the following packages installed:
 
@@ -180,6 +197,25 @@ make install
 
 ### libtoolize
 If you find that libtoolize is missing use glibtoolize instead.
+
+### Python-bindings
+Mac OS X comes with multiple platform specific build Python versions. If you install a different version of Python on Mac OS X make sure that when building and running the Python-bindings you're using the correct version otherwise it will likely result in one of the following errors:
+```
+Fatal Python error: Interpreter not initialized (version mismatch?)
+```
+
+```
+Fatal Python error: PyThreadState_Get: no current thread
+```
+
+To build against a specific version you can tell configure where to look:
+```
+CFLAGS=-I/Library/Frameworks/Python.framework/Versions/2.7/include/ \
+LDFLAGS=-L/Library/Frameworks/Python.framework/Versions/2.7/lib/ \
+./configure --enable-python --with-pyprefix
+```
+
+Adding --with-pyprefix tells configure to use Python to determine where to install the Python-bindings.
 
 ## Sun Solaris
 To build libfwsi on Sun Solaris make sure that /usr/ccs/bin and /usr/sfw/bin are defined in the PATH environment variable.
@@ -330,6 +366,20 @@ Add the following definitions:
 #define HAVE_DEBUG_OUTPUT       1
 ```
 
+## Python-bindings
+To compile the pyfwsi Python-bindings you'll need the Python development files which are part of the Python.org windows installer package.
+
+The Microsoft Visual Studio files are configured to look in:
+```
+C:\Python2.7\
+```
+
+If you want to have the Python development files in a different location you'll have to change the pyfwsi Microsoft Visual Studio settings.
+
+Note that the VSDebug build of the Python-bindings will fail since the Python development files do not come with python2.7_d.lib.
+
+If you do not intend to build the Python-bindings you can safely ignore build errors regarding: pyfwsi.
+
 ## Building
 Open the file:
 ```
@@ -415,7 +465,7 @@ sh msvscpp/scripts/vs2010_x64.sh
 
 To build libfwsi using the Debian package tools make sure you have the following packages installed:
 ```
-sudo apt-get install build-essential debhelper fakeroot autotools-dev []
+sudo apt-get install build-essential debhelper fakeroot autotools-dev python-all-dev python3-all-dev
 ```
 
 If you downloaded the source using git make sure to run ./configure at least once to generate the dpkg packaging files.
@@ -430,6 +480,8 @@ This will create the following files in the parent directory:
 ```
 libfwsi_<version>-1_<arch>.deb
 libfwsi-dev_<version>-1_<arch>.deb
+libfwsi-python_<version>-1_<arch>.deb
+libfwsi-python3_<version>-1_<arch>.deb
 ```
 
 To install, e.g. the library:
@@ -440,7 +492,7 @@ sudo dpkg -i libfwsi_<version>-1_<arch>.deb
 # Using RedHat package tools (RPM)
 To build libfwsi using the RedHat package tools make sure you have the following packages installed:
 ```
-yum install rpm-build []
+yum install rpm-build python-devel python3-devel
 ```
 
 To build:
@@ -453,6 +505,8 @@ This will create the following files in the rpmbuild directory:
 ```
 ~/rpmbuild/RPMS/<arch>/libfwsi-<version>-1.<arch>.rpm
 ~/rpmbuild/RPMS/<arch>/libfwsi-devel-<version>-1.<arch>.rpm
+~/rpmbuild/RPMS/<arch>/libfwsi-python-<version>-1.<arch>.rpm
+~/rpmbuild/RPMS/<arch>/libfwsi-python3-<version>-1.<arch>.rpm
 ~/rpmbuild/SRPMS/libfwsi-<version>-1.src.rpm
 ```
 
@@ -461,14 +515,14 @@ To install, e.g. the library:
 sudo rpm -ivh libfwsi-<version>-1.<arch>.rpm
 ```
 
-# Mac OS X package
+# Using Mac OS X pkgbuild
 pkgbuild can be used to create a Mac OS X package.
 
 The following instructions show how to build libfwsi.pkg and libfwsi.dmg from the command line.
 
-First build libfwsi with Python-bindings:
+First build libfwsi:
 ```
-./configure --prefix=/usr
+./configure --prefix=/usr --enable-python --with-pyprefix
 make
 ```
 
@@ -480,7 +534,7 @@ make install DESTDIR=$PWD/tmp
 This will make sure that library paths in the dylib file is set correctly for distribution.
 This is not the case when you use:
 ```
-./configure --prefix=$PWD/tmp
+./configure --prefix=$PWD/tmp --enable-python --with-pyprefix
 ```
 
 You can check the library paths in the dylib by running:
@@ -507,5 +561,12 @@ pkgbuild --root $PWD/tmp --identifier com.github.libyal.libfwsi --version <versi
 To create a distributable disk image:
 ```
 hdiutil create ../libfwsi-<version>.dmg -srcfolder ../libfwsi-<version>.pkg -fs HFS+
+```
+
+# Using setup.py
+setup.py can be used to create a Python-binding only build.
+
+```
+python setup.py
 ```
 

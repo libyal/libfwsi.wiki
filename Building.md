@@ -20,12 +20,12 @@ Or directly packaged with different package managers:
 ## Source distribution package
 To retrieve the source distribution package go to the [downloads](https://github.com/libyal/libfwsi/releases) page and download the file named:
 ```
-libfwsi-alpha-<version>.tar.gz
+libfwsi-experimental-<version>.tar.gz
 ```
 
 To extract the source distribution package run:
 ```
-tar xfv libfwsi-alpha-<version>.tar.gz
+tar xfv libfwsi-experimental-<version>.tar.gz
 ```
 
 This will create the source directory:
@@ -315,7 +315,7 @@ mount C:\\MinGW /mingw
 
 To build use:
 ```
-tar xfv libfwsi-alpha-<version>.tar.gz
+tar xfv libfwsi-experimental-<version>.tar.gz
 cd libfwsi-<version>/
 CPPFLAGS=-DWINVER=0x0501 ./configure --prefix=/mingw
 make
@@ -497,7 +497,7 @@ yum install rpm-build python-devel python3-devel
 
 To build:
 ```
-mv libfwsi-alpha-<version>.tar.gz libfwsi-<version>.tar.gz
+mv libfwsi-experimental-<version>.tar.gz libfwsi-<version>.tar.gz
 rpmbuild -ta libfwsi-<version>.tar.gz
 ```
 

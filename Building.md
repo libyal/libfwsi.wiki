@@ -14,7 +14,7 @@ Or directly packaged with different package managers:
 * [Using Debian package tools (DEB)](Building#using-debian-package-tools-deb)
 * [Using RedHat package tools (RPM)](Building#using-redhat-package-tools-rpm)
 * [Using Mac OS X pkgbuild](Building#using-mac-os-x-pkgbuild)
-* [Using setup.py](Building#using-setup.py)
+* [Using setup.py](Building#using-setuppy)
 
 # Getting the source
 ## Source distribution package

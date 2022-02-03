@@ -197,7 +197,8 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {fe1290f0-cfbd-11cf-a330-00aa00c16e65} | 2000 | | Directory |
 | {ff393560-c2a7-11cf-bff4-444553540000} | 2000, XP, 2003, Vista, 2008, 7, 8 | | History |
 
-= Notes =
+## Notes
+
 **TODO values obtained from older notes**
 
 | **GUID** | **Identifier** | **Description** |

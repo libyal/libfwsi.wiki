@@ -9,5 +9,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libfwsi/wiki/Building)
 * [Downloads](https://github.com/libyal/libfwsi/releases)
-* [Documentation](https://github.com/libyal/libfwsi/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libfwsi/tree/main/documentation)
 

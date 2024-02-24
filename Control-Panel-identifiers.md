@@ -33,7 +33,7 @@ The following control panel items are specific to Windows Vista.
 | f82df8f7-8b9f-442e-a48c-818ea735ff9b | Pen and Input Devices (Pen and Touch) |
 | fcfeecae-ee1b-4849-ae50-685dcf7717ec | Problem Reports and Solutions |
 
-Windows 7 and later?
+Windows 7 and later
 
 | **GUID** | **Control Panel Item** |
 | --- | --- |
@@ -42,6 +42,7 @@ Windows 7 and later?
 | 8e908fc9-becc-40f6-915b-f4ca0e70d03d | Network and Sharing Center |
 | bb06c0e4-d293-4f75-8a90-cb05b6477eee | System |
 | bb64f8a7-bee7-4e1a-ab8d-7d8273f7fdb6 | Action Center |
+| c58c4893-3be0-4b45-abb5-a63e4b8c8651 | Troubleshooting |
 
 # External Links
 * [MSDN: Canonical Names of Control Panel Items](http://msdn.microsoft.com/en-us/library/windows/desktop/ee330741(v=vs.85).aspx)

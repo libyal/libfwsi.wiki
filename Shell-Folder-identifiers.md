@@ -88,6 +88,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {64693913-1c21-4f30-a98f-4e52906d3b56} | 8 | CLSID_AppInstanceFolder | |
 | {67718415-c450-4f3c-bf8a-b487642dc39b} | Vista, 7, 8 | | Windows Features |
 | {6785bfac-9d2d-4be5-b7e2-59937e8fb80a} | 2008, 7, 8 | | Other Users Folder |
+| {679f85cb-0220-4080-b29b-5540cc05aab6} | 10 | Quick access
 | {67ca7650-96e6-4fdd-bb43-a8e774f73a57} | 7, 8 | | Home Group Control Panel (Home Group) |
 | {692f0339-cbaa-47e6-b5b5-3b84db604e87} | XP, 2003, Vista | | Extensions Manager Folder |
 | {6dfd7c5c-2451-11d3-a299-00c04f8ef6af} | XP, 2003, Vista | | Folder Options |

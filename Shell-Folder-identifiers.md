@@ -8,6 +8,25 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 
 **Note that the Windows versions below are intended for indicative purposes, it is likely that some of these class identifiers are application or Windows sub-system specific.**
 
+<table border="1" class="docutils">
+  <tbody>
+    <tr>
+      <td><b>Identifier:</b></td>
+      <td>{{00c6d95f-329c-409a-81d7-c46c66ea7f33}}</td>
+    </tr>
+    <tr>
+      <td><b>Name:</b></td>
+      <td>DefaultLocation</td>
+    </tr>
+    <tr>
+      <td><b>Seen on:</b></td>
+      <td>Windows 7</td>
+    </tr>
+  </tbody>
+</table>
+
+&nbsp;
+
 | **GUID** | **Windows version** | **Identifier** | **Description** |
 | --- | --- | --- | --- |
 | {00020d75-0000-0000-c000-000000000046} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Inbox |

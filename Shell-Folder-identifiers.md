@@ -3486,7 +3486,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Games Explorer</td>
+      <td>Games Explorer (My Games)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3505,7 +3505,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>printhood delegate folder</td>
+      <td>PrintHood delegate folder</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3562,7 +3562,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>StreamBackedFolder</td>
+      <td>Stream Backed Folder</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3838,6 +3838,10 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
       <td>{fbf23b42-e3f0-101b-8488-00aa003e56f8}</td>
     </tr>
     <tr>
+      <td><b>Name:</b></td>
+      <td>Internet Explorer</td>
+    </tr>
+    <tr>
       <td><b>Seen on:</b></td>
       <td>Windows 2000, Windows XP 32-bit, Windows 2003, Windows XP 64-bit</td>
     </tr>
@@ -3900,23 +3904,6 @@ Older notes
 | {c291a080-b400-4e34-ae3f-3d2b9637d56c} | XP | | UNCFATShellFolder Class |
 | {d426cfd0-87fc-4906-98d9-a23f5d515d61} | XP | | Windows Search Service Outlook Express Protocol Handler |
 | {d5b1944e-db4e-482e-b3f1-db05827f0978} | XP | | Softex OmniPass Encrypted Folder |
-| {ed228fdf-9ea8-4870-83b1-96b02cfe0d52} | Vista, 7, 8 | | My Games (Games Explorer) |
-| {ed50fc29-b964-48a9-afb3-15ebb9b97f36} | Vista, 2008, 7, 8 | | PrintHood delegate folder |
-| {ed7ba470-8e54-465e-825c-99712043e01c} | Vista, 2008, 7, 8 | | All Tasks |
-| {ed834ed6-4b5a-4bfe-8f11-a626dcb6a921} | Vista, 7, 8 | | Personalization Control Panel |
-| {edc978d6-4d53-4b2f-a265-5805674be568} | 8 | | Stream Backed Folder |
-| {f02c1a0d-be21-4350-88b0-7367fc96ef3c} | Vista, 2008, 7, 8 | | Computers and Devices |
-| {f1390a9a-a3f4-4e5d-9c5f-98f3bd8d935c} | Vista, 7, 8 | | Sync Setup Delegate Folder |
-| {f3f5824c-ad58-4728-af59-a1ebe3392799} | 7, 8 | | Sticky Notes Namespace Extension for Windows Desktop Search |
-| {f5175861-2688-11d0-9c5e-00aa00a45957} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Subscription Folder |
-| {f6b6e965-e9b2-444b-9286-10c9152edbc5} | 8 | | History Vault |
-| {f8c2ab3b-17bc-41da-9758-339d7dbf2d88} | 2008, 7, 8 | | Previous Versions Results Folder |
-| {f90c627b-7280-45db-bc26-cce7bdd620a4} | 8 | | All Tasks |
-| {f942c606-0914-47ab-be56-1321b8035096} | 8 | | Storage Spaces |
-| {fb0c9c8a-6c50-11d1-9f1d-0000f8757fcd} | XP, 2003 | | Scanners & Cameras |
-| {fbf23b42-e3f0-101b-8488-00aa003e56f8} | NT4, 2000, XP, 2003 | | Internet Explorer |
-| {fe1290f0-cfbd-11cf-a330-00aa00c16e65} | 2000 | | Directory |
-| {ff393560-c2a7-11cf-bff4-444553540000} | 2000, XP, 2003, Vista, 2008, 7, 8 | | History |
 
 ## Notes
 

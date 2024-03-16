@@ -1469,7 +1469,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Speech Recognition</td>
+      <td>Speech Recognition (Speech Recognition Options)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1488,7 +1488,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>UsersFiles</td>
+      <td>Users Files (Shared Documents Folder)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1715,6 +1715,10 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
       <td>{679f85cb-0220-4080-b29b-5540cc05aab6}</td>
     </tr>
     <tr>
+      <td><b>Name:</b></td>
+      <td>Quick access</td>
+    </tr>
+    <tr>
       <td><b>Seen on:</b></td>
       <td>Windows 10 (1511, 1607, 1703, 1709, 1803, 1809, 1903, 1909, 2004, 20H2), Windows 2016, Windows 2019, Windows 11 (21H2)</td>
     </tr>
@@ -1731,7 +1735,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>HomeGroup Control Panel</td>
+      <td>Home Group Control Panel (Home Group)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1788,7 +1792,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Network Connections</td>
+      <td>Network Connections (Network and Dial-up Connections)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1883,7 +1887,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>User Accounts</td>
+      <td>User Accounts (Users and Passwords)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2035,7 +2039,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Internet Folder</td>
+      <td>Internet Folder (Internet Explorer or Homepage)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3889,38 +3893,10 @@ Older notes
 | {0bd8e793-d371-11d1-b0b5-0060972919d7} | 7 | | !SolidWorks Enterprise PDM |
 | {13e7f612-f261-4391-bea2-39df4f3fa311} | XP | | Windows Desktop Search |
 | {1f43a58c-ea28-43e6-9ec4-34574a16ebb7} | XP | | Windows Desktop Search MAPI Namespace Extension Class |
-| {5399e694-6ce5-4d6c-8fce-1d8870fdcba0} | 2008, 7, 8 | | Control Panel command object for Start menu and desktop |
 | {52205fd8-5dfb-447d-801a-d0b52f2e83e1} | 8 | | *TODO found in File Explorer.lnk* |
-| {58e3c745-d971-4081-9034-86e34b30836a} | Vista, 7, 8 | | Speech Recognition Options |
-| {59031a47-3f72-44a7-89c5-5595fe6b30ee} | XP, 2003, Vista, 2008, 7, 8 | | Shared Documents Folder (Users Files) |
-| {5ea4f148-308c-46d7-98a9-49041b1dd468} | Vista, 7, 8 | | Mobility Center Control Panel |
 | {60632754-c523-4b62-b45c-4172da012619} | Vista, 2008, 7, 8 | | User Accounts |
-| {63da6ec0-2e98-11cf-8d82-444553540000} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Microsoft FTP Folder |
-| {640167b4-59b0-47a6-b335-a6b3c0695aea} | XP, 2003 | | Portable Media Devices |
-| {645ff040-5081-101b-9f08-00aa002f954e} | NT4, 2000, XP, 2003, Vista, 2008, 7, 8 | | Recycle Bin |
-| {64693913-1c21-4f30-a98f-4e52906d3b56} | 8 | CLSID_AppInstanceFolder | |
-| {67718415-c450-4f3c-bf8a-b487642dc39b} | Vista, 7, 8 | | Windows Features |
-| {6785bfac-9d2d-4be5-b7e2-59937e8fb80a} | 2008, 7, 8 | | Other Users Folder |
-| {679f85cb-0220-4080-b29b-5540cc05aab6} | 10 | Quick access
-| {67ca7650-96e6-4fdd-bb43-a8e774f73a57} | 7, 8 | | Home Group Control Panel (Home Group) |
-| {692f0339-cbaa-47e6-b5b5-3b84db604e87} | XP, 2003, Vista | | Extensions Manager Folder |
-| {6dfd7c5c-2451-11d3-a299-00c04f8ef6af} | XP, 2003, Vista | | Folder Options |
-| {7007acc7-3202-11d1-aad2-00805fc1270e} | 2000, XP, 2003, Vista | | Network Connections (Network and Dial-up Connections) |
-| {708e1662-b832-42a8-bbe1-0a77121e3908} | Vista | | Tree property value folder |
-| {71d99464-3b6b-475c-b241-e15883207529} | Vista, 7, 8 | | Sync Results Folder |
-| {72b36e70-8700-42d6-a7f7-c9ab3323ee51} | 2008, 7, 8 | | Search Connector Folder |
-| {78f3955e-3b90-4184-bd14-5397c15f1efc} | Vista, 7, 8 | | Performance Information and Tools |
-| {7a9d77bd-5403-11d2-8785-2e0420524153} | 2000, XP, Vista, 7, 8 | | User Accounts (Users and Passwords) |
-| {7b81be6a-ce2b-4676-a29e-eb907a5126c5} | Vista, 2008, 7, 8 | | Programs and Features |
-| {7bd29e00-76c1-11cf-9dd0-00a0c9034933} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Temporary Internet Files |
-| {7bd29e01-76c1-11cf-9dd0-00a0c9034933} | XP, 2003, Vista, 2008, 7, 8 | | Temporary Internet Files |
-| {7be9d83c-a729-4d97-b5a7-1b7313c39e0a} | XP, 2003, Vista, 2008, 7, 8 | | Programs Folder |
 | {8060b2e3-c9d7-4a5d-8c6b-ce8eba111328} | 8 | | Proximity CPL |
 | {8343457c-8703-410f-ba8b-8b026e431743} | 8 | | Feedback Tool |
-| {85bbd920-42a0-1069-a2e4-08002b30309d} | NT4, 2000, XP, 2003, Vista, 7, 8 | | Briefcase |
-| {863aa9fd-42df-457b-8e4d-0de1b8015c60} | 2008, 7, 8 | | Remote Printers |
-| {865e5e76-ad83-4dca-a109-50dc2113ce9a} | Vista, 2008, 7, 8 | | Programs Folder and Fast Items |
-| {871c5380-42a0-1069-a2ea-08002b30309d} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Internet Explorer (Homepage) |
 | {87630419-6216-4ff8-a1f0-143562d16d5c} | 7, 8 | | Mobile Broadband Profile Settings Editor |
 | {877ca5ac-cb41-4842-9c69-9136e42d47e2} | Vista, 7, 8 | | File Backup Index |
 | {88c6c381-2e85-11d0-94de-444553540000} | 2000, XP, 2003, Vista, 2008, 7, 8 | | ActiveX Cache Folder |

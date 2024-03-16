@@ -12,7 +12,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
   <tbody>
     <tr>
       <td><b>Identifier:</b></td>
-      <td>{{00c6d95f-329c-409a-81d7-c46c66ea7f33}}</td>
+      <td>{00c6d95f-329c-409a-81d7-c46c66ea7f33}</td>
     </tr>
     <tr>
       <td><b>Name:</b></td>

@@ -1532,7 +1532,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Users Files (Shared Documents Folder)</td>
+      <td>Users Files</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Shared Documents Folder</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1836,7 +1840,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Network Connections (Network and Dial-up Connections)</td>
+      <td>Network and Dial-up Connections</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Network Connections</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1931,7 +1939,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>User Accounts (Users and Passwords)</td>
+      <td>User Accounts</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Users and Passwords</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2797,7 +2809,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Backup And Restore (Backup and Restore Center or Windows 7 File Recovery)</td>
+      <td>Backup And Restore</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Windows 7 File Recovery</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2835,7 +2851,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Security and Maintenance CPL (Action Center Control Panel)</td>
+      <td>Security and Maintenance CPL</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Action Center CPL</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3059,7 +3079,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Getting Started (Welcome Center)</td>
+      <td>Getting Started</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Welcome Center</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3116,7 +3140,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Windows Tools (Administrative Tools)</td>
+      <td>Administrative Tools</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Windows Tools</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3321,6 +3349,10 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
+      <td>Search Results</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
       <td>Search Results Folder</td>
     </tr>
     <tr>
@@ -3588,6 +3620,10 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     <tr>
       <td><b>Name:</b></td>
       <td>Personalization Control Panel</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Personalization CPL Provider</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>

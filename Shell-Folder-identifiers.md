@@ -2133,10 +2133,6 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
       <td>{89d83576-6bd1-4c86-9454-beb04e94c819}</td>
     </tr>
     <tr>
-      <td><b>Name:</b></td>
-      <td>@%systemroot%\system32\mssvp.dll,-110</td>
-    </tr>
-    <tr>
       <td><b>Seen on:</b></td>
       <td>Windows Vista, Windows 7, Windows 8.0, Windows 8.1, Windows 10 (1511, 1607, 1703, 1709, 1803, 1809, 1903, 1909, 2004, 20H2), Windows 2016, Windows 2019, Windows 11 (21H2)</td>
     </tr>
@@ -2247,6 +2243,10 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
       <td>{9343812e-1c37-4a49-a12e-4b2d810d956b}</td>
     </tr>
     <tr>
+      <td><b>Name:</b></td>
+      <td>Search Home</td>
+    </tr>
+    <tr>
       <td><b>Class name:</b></td>
       <td>CLSID_SearchHome</td>
     </tr>
@@ -2343,7 +2343,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Network Connections</td>
+      <td>Network Connections (Network and Dial-up Connections)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2362,7 +2362,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>IE RSS Feeds Folder</td>
+      <td>Internet Explorer (IE) RSS Feeds Folder</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2457,7 +2457,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>System Recovery</td>
+      <td>System Recovery (Recovery)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3897,28 +3897,6 @@ Older notes
 | {60632754-c523-4b62-b45c-4172da012619} | Vista, 2008, 7, 8 | | User Accounts |
 | {8060b2e3-c9d7-4a5d-8c6b-ce8eba111328} | 8 | | Proximity CPL |
 | {8343457c-8703-410f-ba8b-8b026e431743} | 8 | | Feedback Tool |
-| {87630419-6216-4ff8-a1f0-143562d16d5c} | 7, 8 | | Mobile Broadband Profile Settings Editor |
-| {877ca5ac-cb41-4842-9c69-9136e42d47e2} | Vista, 7, 8 | | File Backup Index |
-| {88c6c381-2e85-11d0-94de-444553540000} | 2000, XP, 2003, Vista, 2008, 7, 8 | | ActiveX Cache Folder |
-| {896664f7-12e1-490f-8782-c0835afd98fc} | 2008, 7, 8 | | Libraries delegate folder that appears in Users Files Folder |
-| {89d83576-6bd1-4c86-9454-beb04e94c819} | Vista, 7, 8 | | *TODO* |
-| {8e908fc9-becc-40f6-915b-f4ca0e70d03d} | Vista, 2008, 7, 8 | | Network and Sharing Center |
-| {8fd8b88d-30e1-4f25-ac2b-553d3d65f0ea} | 2008, 7, 8 | | DXP |
-| {9113a02d-00a3-46b9-bc5f-9c04daddd5d7} | 2008, 7, 8 | | Enhanced Storage Data Source |
-| {93412589-74d4-4e4e-ad0e-e0cb621440fd} | 2008, 7, 8 | | Font Settings |
-| {9343812e-1c37-4a49-a12e-4b2d810d956b} | Vista, 2008, 7, 8 | | Search Home |
-| {96437431-5a90-4658-a77c-25478734f03e} | 2008 | | Server Manager |
-| {96ae8d84-a250-4520-95a5-a47a7e3c548b} | Vista, 7, 8 | | Parental Controls |
-| {98d99750-0b8a-4c59-9151-589053683d73} | 7, 8 | | Windows Search Service Media Center Namespace Extension Handler |
-| {98f275b4-4fff-11e0-89e2-7b86dfd72085} | 8 | CLSID_StartMenuLauncherProviderFolder | |
-| {992cffa0-f557-101a-88ec-00dd010ccc48} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Network Connections (Network and Dial-up Connections) |
-| {9a096bb5-9dc3-4d1c-8526-c3cbf991ea4e} | XP, Vista, 2008, 7, 8 | | Internet Explorer RSS Feeds Folder |
-| {9c60de1e-e5fc-40f4-a487-460851a8d915} | Vista, 2008, 7, 8 | | AutoPlay |
-| {9c73f5e5-7ae7-4e32-a8e8-8d23b85255bf} | Vista, 7, 8 | | Sync Center Folder |
-| {9db7a13c-f208-4981-8353-73cc61ae2783} | XP, 2003, 2008, 7, 8 | | Previous Versions |
-| {9f433b7c-5f96-4ce1-ac28-aeaa1cc04d7c} | Vista | | Security Center |
-| {9fe63afd-59cf-4419-9775-abcc3849f861} | 7, 8 | | System Recovery (Recovery) |
-| {a00ee528-ebd9-48b8-944a-8942113d46ac} | 8 | CLSID_StartMenuCommandingProviderFolder | |
 | {a3c3d402-e56c-4033-95f7-4885e80b0111} | 2008, 7, 8 | | Previous Versions Results Delegate Folder |
 | {a5a3563a-5755-4a6f-854e-afa3230b199f} | 2008, 7, 8 | | Library Folder |
 | {a5e46e3a-8849-11d1-9d8c-00c04fc99d61} | 2000, XP, 2003, Vista | | Microsoft Browser Architecture |

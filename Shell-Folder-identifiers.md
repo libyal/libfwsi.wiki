@@ -3984,8 +3984,8 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 | {8060b2e3-c9d7-4a5d-8c6b-ce8eba111328} | 8 | | Proximity CPL |
 | {8343457c-8703-410f-ba8b-8b026e431743} | 8 | | Feedback Tool |
 | {c291a080-b400-4e34-ae3f-3d2b9637d56c} | XP | | UNCFATShellFolder Class |
-| {cce6191f-13b2-44fa-8d14-324728beef2c} | | Unknown found in XP BagMRU |
+| {cce6191f-13b2-44fa-8d14-324728beef2c} | | | Unknown found in XP BagMRU |
 | {d426cfd0-87fc-4906-98d9-a23f5d515d61} | XP | | Windows Search Service Outlook Express Protocol Handler |
 | {d5b1944e-db4e-482e-b3f1-db05827f0978} | XP | | Softex OmniPass Encrypted Folder |
-| {dfd52831-23a3-2823-0400-000000001f28} | | Unknown found in Windows 7 BagMRU |
-| {fbeb8a05-beee-4442-804e-409d6c4515e9} | | CDBurn related? found in Windows 7 BagMRU |
+| {dfd52831-23a3-2823-0400-000000001f28} | | | Unknown found in Windows 7 BagMRU |
+| {fbeb8a05-beee-4442-804e-409d6c4515e9} | | | CDBurn related? found in Windows 7 BagMRU |

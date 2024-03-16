@@ -2586,7 +2586,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Device Center</td>
+      <td>Device Center (Devices and Printers)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2620,7 +2620,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>StartMenuAllPrograms</td>
+      <td>Start Menu All Programs</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2639,7 +2639,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>DevicePairingFolder Initialization</td>
+      <td>Device Pairing Folder Initialization (Device Pairing Folder)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2658,7 +2658,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>@%SystemRoot%\system32\cscui.dll,-6000</td>
+      <td>Offline Files Folder</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2677,7 +2677,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>delegate folder that appears in Computer</td>
+      <td>delegate folder that appears in Computer (Nethood delegate folder)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2693,6 +2693,10 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     <tr>
       <td><b>Identifier:</b></td>
       <td>{b2952b16-0e07-4e5a-b993-58c52cb94cae}</td>
+    </tr>
+    <tr>
+      <td><b>Name:</b></td>
+      <td>DB Folder</td>
     </tr>
     <tr>
       <td><b>Class name:</b></td>
@@ -2749,7 +2753,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Windows 7 File Recovery</td>
+      <td>Backup And Restore (Backup and Restore Center or Windows 7 File Recovery)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2787,7 +2791,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Security and Maintenance CPL</td>
+      <td>Security and Maintenance CPL (Action Center Control Panel)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2841,10 +2845,6 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     <tr>
       <td><b>Identifier:</b></td>
       <td>{bd7a2e7b-21cb-41b2-a086-b309680c6b7e}</td>
-    </tr>
-    <tr>
-      <td><b>Name:</b></td>
-      <td>@%systemroot%\system32\mssvp.dll,-112</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2939,7 +2939,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>DeviceCenter Initialization</td>
+      <td>Device Center Initialization</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -2977,7 +2977,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>AppSuggestedLocations</td>
+      <td>Application Suggested Locations</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3015,7 +3015,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Getting Started</td>
+      <td>Getting Started (Welcome Center)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3072,7 +3072,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Windows Tools</td>
+      <td>Windows Tools (Administrative Tools)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3163,7 +3163,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Ease of Access</td>
+      <td>Ease of Access (Ease of Access Center)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3220,7 +3220,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Secure Startup</td>
+      <td>Secure Startup (BitLocker Drive Encryption)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3296,7 +3296,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Scanners & Cameras</td>
+      <td>Scanners & Cameras (Scanners and Cameras)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3410,7 +3410,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>CompressedFolder</td>
+      <td>Compressed Folder</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3448,7 +3448,7 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Sensors</td>
+      <td>Sensors (Location and Other Sensors)</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -3897,56 +3897,9 @@ Older notes
 | {60632754-c523-4b62-b45c-4172da012619} | Vista, 2008, 7, 8 | | User Accounts |
 | {8060b2e3-c9d7-4a5d-8c6b-ce8eba111328} | 8 | | Proximity CPL |
 | {8343457c-8703-410f-ba8b-8b026e431743} | 8 | | Feedback Tool |
-| {a3c3d402-e56c-4033-95f7-4885e80b0111} | 2008, 7, 8 | | Previous Versions Results Delegate Folder |
-| {a5a3563a-5755-4a6f-854e-afa3230b199f} | 2008, 7, 8 | | Library Folder |
-| {a5e46e3a-8849-11d1-9d8c-00c04fc99d61} | 2000, XP, 2003, Vista | | Microsoft Browser Architecture |
-| {a6482830-08eb-41e2-84c1-73920c2badb9} | 8 | | Removable Storage Devices |
-| {a8a91a66-3a7d-4424-8d24-04e180695c7a} | 2008, 7, 8 | | Device Center (Devices and Printers) |
-| {aee2420f-d50e-405c-8784-363c582bf45a} | 2008, 7, 8 | | Device Pairing Folder |
-| {afdb1f70-2a4c-11d2-9039-00c04f8eeb3e} | 2000, XP, 2003, 8 | | Offline Files Folder |
-| {b155bdf8-02f0-451e-9a26-ae317cfd7779} | Vista, 2008, 7, 8 | | Nethood delegate folder (Delegate folder that appears in Computer) |
-| {b2952b16-0e07-4e5a-b993-58c52cb94cae} | Vista, 2008, 7, 8 | | DB Folder |
-| {b4fb3f98-c1ea-428d-a78a-d1f5659cba93} | 2008, 7, 8 | | Other Users Folder |
-| {b98a2bea-7d42-4558-8bd1-832f41bac6fd} | 7, 8 | | Backup And Restore (Backup and Restore Center) |
-| {bb06c0e4-d293-4f75-8a90-cb05b6477eee} | Vista, 2008, 7, 8 | | System |
-| {bb64f8a7-bee7-4e1a-ab8d-7d8273f7fdb6} | 2008, 7, 8 | | Action Center Control Panel |
-| {bc476f4c-d9d7-4100-8d4e-e043f6dec409} | XP, Vista | | Microsoft Browser Architecture |
-| {bc48b32f-5910-47f5-8570-5074a8a5636a} | Vista, 7, 8 | | Sync Results Delegate Folder |
-| {bd7a2e7b-21cb-41b2-a086-b309680c6b7e} | Vista, 7, 8 | | *TODO* |
-| {bd84b380-8ca2-1069-ab1d-08000948f534} | Vista, 2008, 7, 8 | | Microsoft Windows Font Folder |
-| {bdeadf00-c265-11d0-bced-00a0c90ab50f} | 2000, XP | | Web Folders |
-| {be122a0e-4503-11da-8bde-f66bad1e3f3a} | Vista | | Windows Anytime Upgrade |
-| {bf782cc9-5a52-4a17-806c-2a894ffeeac5} | 8 | | Language Settings |
 | {c291a080-b400-4e34-ae3f-3d2b9637d56c} | XP | | UNCFATShellFolder Class |
-| {c2b136e2-d50e-405c-8784-363c582bf43e} | 2008, 7, 8 | | Device Center Initialization |
-| {c555438b-3c23-4769-a71f-b6d3d9b6053a} | 2008, 7, 8 | | Display |
-| {c57a6066-66a3-4d91-9eb9-41532179f0a5} | 2008, 7, 8 | | Application Suggested Locations |
-| {c58c4893-3be0-4b45-abb5-a63e4b8c8651} | 2008, 7, 8 | | Troubleshooting |
-| {cb1b7f8c-c50a-4176-b604-9e24dee8d4d1} | Vista, 7 | | Welcome Center (Getting Started) |
-| {d2035edf-75cb-4ef1-95a7-410d9ee17170} | 8 | | DLNA Content Directory Data Source |
-| {d20ea4e1-3957-11d2-a40b-0c5020524152} | 2000, XP, 2003, Vista | | Fonts |
-| {d20ea4e1-3957-11d2-a40b-0c5020524153} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Administrative Tools |
-| {d34a6ca6-62c2-4c34-8a7c-14709c1ad938} | Vista, 2008, 7, 8 | | Common Places FS Folder |
 | {d426cfd0-87fc-4906-98d9-a23f5d515d61} | XP | | Windows Search Service Outlook Express Protocol Handler |
-| {d4480a50-ba28-11d1-8e75-00c04fa31a86} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Add Network Place |
-| {d450a8a1-9568-45c7-9c0e-b4f9fb4537bd} | Vista, 2008, 7, 8 | | Installed Updates |
-| {d555645e-d4f8-4c29-a827-d93c859c4f2a} | Vista, 2008, 7, 8 | | Ease of Access (Ease of Access Center) |
 | {d5b1944e-db4e-482e-b3f1-db05827f0978} | XP | | Softex OmniPass Encrypted Folder |
-| {d6277990-4c6a-11cf-8d87-00aa0060f5bf} | 2000, XP, 2003 | | Scheduled Tasks |
-| {d8559eb9-20c0-410e-beda-7ed416aecc2a} | Vista, 7, 8 | | Windows Defender |
-| {d9ef8727-cac2-4e60-809e-86f80a666c91} | 8 | | Secure Startup (BitLocker Drive Encryption) |
-| {daf95313-e44d-46af-be1b-cbacea2c3065} | 2008, 7, 8 | CLSID_StartMenuProviderFolder | |
-| {dffacdc5-679f-4156-8947-c5c76bc0b67f} | Vista, 2008, 7, 8 | | Delegate folder that appears in Users Files Folder |
-| {e17d4fc0-5564-11d1-83f2-00a0c90dc849} | 2000, XP, 2003 | | Search Results Folder |
-| {e211b736-43fd-11d1-9efb-0000f8757fcd} | XP, 2003 | | Scanners and Cameras |
-| {e345f35f-9397-435c-8f95-4e922c26259e} | 2008, 7, 8 | CLSID_StartMenuPathCompleteProviderFolder | |
-| {e413d040-6788-4c22-957e-175d1c513a34} | Vista, 7, 8 | | Sync Center Conflict Delegate Folder |
-| {e773f1af-3a65-4866-857d-846fc9c4598a} | XP, 2003 | | Shell Storage Folder Viewer |
-| {e7de9b1a-7533-4556-9484-b26fb486475e} | Vista, 2008, 7 | | Network Map |
-| {e7e4bc40-e76a-11ce-a9bb-00aa004ae837} | 2000, XP, 2003, Vista, 2008, 7, 8 | | Shell DocObject Viewer |
-| {e88dcce0-b7b3-11d1-a9f0-00aa0060fa31} | XP, 2003, Vista, 2008, 7, 8 | | Compressed Folder |
-| {e95a4861-d57a-4be1-ad0f-35267e261739} | Vista, 7, 8 | | Windows SideShow |
-| {e9950154-c418-419e-a90a-20c5287ae24b} | 7, 8 | | Sensors (Location and Other Sensors) |
 | {ed228fdf-9ea8-4870-83b1-96b02cfe0d52} | Vista, 7, 8 | | My Games (Games Explorer) |
 | {ed50fc29-b964-48a9-afb3-15ebb9b97f36} | Vista, 2008, 7, 8 | | PrintHood delegate folder |
 | {ed7ba470-8e54-465e-825c-99712043e01c} | Vista, 2008, 7, 8 | | All Tasks |

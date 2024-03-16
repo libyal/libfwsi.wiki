@@ -3972,20 +3972,19 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
 
 **Values obtained from older notes**
 
-| **GUID** | **Windows version** | **Identifier** | **Description** |
-| --- | --- | --- | --- |
-| {00020d76-0000-0000-c000-000000000046} | NT4 | | Inbox |
-| {0875dcb6-c686-4243-9432-adccf0b9f2d7} | 7 | | Microsoft !OneNote Namespace Extension for Windows Desktop Search |
-| {0bd8e793-d371-11d1-b0b5-0060972919d7} | 7 | | !SolidWorks Enterprise PDM |
-| {13e7f612-f261-4391-bea2-39df4f3fa311} | XP | | Windows Desktop Search |
-| {1f43a58c-ea28-43e6-9ec4-34574a16ebb7} | XP | | Windows Desktop Search MAPI Namespace Extension Class |
-| {52205fd8-5dfb-447d-801a-d0b52f2e83e1} | 8 | | *TODO found in File Explorer.lnk* |
-| {60632754-c523-4b62-b45c-4172da012619} | Vista, 2008, 7, 8 | | User Accounts |
-| {8060b2e3-c9d7-4a5d-8c6b-ce8eba111328} | 8 | | Proximity CPL |
-| {8343457c-8703-410f-ba8b-8b026e431743} | 8 | | Feedback Tool |
-| {c291a080-b400-4e34-ae3f-3d2b9637d56c} | XP | | UNCFATShellFolder Class |
-| {cce6191f-13b2-44fa-8d14-324728beef2c} | | | Unknown found in XP BagMRU |
-| {d426cfd0-87fc-4906-98d9-a23f5d515d61} | XP | | Windows Search Service Outlook Express Protocol Handler |
-| {d5b1944e-db4e-482e-b3f1-db05827f0978} | XP | | Softex OmniPass Encrypted Folder |
-| {dfd52831-23a3-2823-0400-000000001f28} | | | Unknown found in Windows 7 BagMRU |
-| {fbeb8a05-beee-4442-804e-409d6c4515e9} | | | CDBurn related? found in Windows 7 BagMRU |
+| **GUID** | **Windows version** | **Description** |
+| --- | --- | --- |
+| {00020d76-0000-0000-c000-000000000046} | NT4 | Inbox |
+| {0875dcb6-c686-4243-9432-adccf0b9f2d7} | 7 | Microsoft !OneNote Namespace Extension for Windows Desktop Search |
+| {0bd8e793-d371-11d1-b0b5-0060972919d7} | 7 | !SolidWorks Enterprise PDM |
+| {13e7f612-f261-4391-bea2-39df4f3fa311} | XP | Windows Desktop Search |
+| {1f43a58c-ea28-43e6-9ec4-34574a16ebb7} | XP | Windows Desktop Search MAPI Namespace Extension Class |
+| {52205fd8-5dfb-447d-801a-d0b52f2e83e1} | 8 | *TODO found in File Explorer.lnk* |
+| {8060b2e3-c9d7-4a5d-8c6b-ce8eba111328} | 8 | Proximity CPL |
+| {8343457c-8703-410f-ba8b-8b026e431743} | 8 | Feedback Tool |
+| {c291a080-b400-4e34-ae3f-3d2b9637d56c} | XP | UNCFATShellFolder Class |
+| {cce6191f-13b2-44fa-8d14-324728beef2c} | | Unknown found in XP BagMRU |
+| {d426cfd0-87fc-4906-98d9-a23f5d515d61} | XP | Windows Search Service Outlook Express Protocol Handler |
+| {d5b1944e-db4e-482e-b3f1-db05827f0978} | XP | Softex OmniPass Encrypted Folder |
+| {dfd52831-23a3-2823-0400-000000001f28} | | Unknown found in Windows 7 BagMRU |
+| {fbeb8a05-beee-4442-804e-409d6c4515e9} | | CDBurn related? found in Windows 7 BagMRU |

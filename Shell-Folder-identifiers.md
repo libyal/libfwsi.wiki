@@ -236,7 +236,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Cabinet Shell Folder (Cabinet File)</td>
+      <td>Cabinet File</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Cabinet Shell Folder</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -270,7 +274,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Taskbar (Taskbar and Start Menu)</td>
+      <td>Taskbar and Start Menu</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Taskbar</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -494,7 +502,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Computer Search Results Folder (Search Results - Computers)</td>
+      <td>Computer Search Results Folder</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Search Results - Computers</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -532,7 +544,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Network (My Network Places)</td>
+      <td>Network</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>My Network Places</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -551,7 +567,15 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>This PC (My Computer or Computer)</td>
+      <td>My Computer</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Computer</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>This PC</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -570,7 +594,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>All Control Panel Items (Control Panel)</td>
+      <td>All Control Panel Items</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Control Panel</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -589,7 +617,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Printers (Printers and Faxes)</td>
+      <td>Printers and Faxes</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Printers</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1048,7 +1080,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Favorites (Common Places)</td>
+      <td>Favorites</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Common Places</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1260,7 +1296,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Windows Defender Firewall (Windows Firewall)</td>
+      <td>Windows Firewall</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Windows Defender Firewall</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
@@ -1469,7 +1509,11 @@ Where {%GUID%} is a GUID in the form: {00000000-0000-0000-0000-000000000000}.
     </tr>
     <tr>
       <td><b>Name:</b></td>
-      <td>Speech Recognition (Speech Recognition Options)</td>
+      <td>Speech Recognition</td>
+    </tr>
+    <tr>
+      <td><b>Alternate name:</b></td>
+      <td>Speech Recognition Options</td>
     </tr>
     <tr>
       <td><b>Seen on:</b></td>
